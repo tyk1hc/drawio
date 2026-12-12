@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="ijGRxaIIK--cDY5Yy1lz">
-    <mxGraphModel dx="1307" dy="728" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1310" dy="728" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -343,6 +343,42 @@
             <mxPoint x="1780" y="1645" as="sourcePoint" />
             <mxPoint x="1784.1599999999994" y="1516.7800000000002" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-123" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Github&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="76.9" x="600" y="1760" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-124" parent="1" style="dashed=0;outlineConnect=0;html=1;align=center;labelPosition=center;verticalLabelPosition=bottom;verticalAlign=top;shape=mxgraph.weblogos.github;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="75" width="75" x="600" y="1685" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-125" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=2;dashed=1;" target="hjw0BzsV2dorfpr1pjSg-96" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="1725" />
+              <mxPoint x="720" y="1840" />
+              <mxPoint x="879.88" y="1840" />
+            </Array>
+            <mxPoint x="676.9000000000001" y="1725" as="sourcePoint" />
+            <mxPoint x="726.9000000000001" y="1675" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-126" parent="1" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.authenticated_user;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="78" width="78" x="480" y="1682" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-127" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;" value="Administrator" vertex="1">
+          <mxGeometry height="40" width="96.9" x="470.55" y="1760" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-128" edge="1" parent="1" source="hjw0BzsV2dorfpr1pjSg-115" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeWidth=2;dashed=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1677.13" y="1880" />
+              <mxPoint x="520" y="1880" />
+            </Array>
+            <mxPoint x="1580" y="1900" as="sourcePoint" />
+            <mxPoint x="520.55" y="1800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-129" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;" value="TLS" vertex="1">
+          <mxGeometry height="40" width="76.9" x="1160" y="1840" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
