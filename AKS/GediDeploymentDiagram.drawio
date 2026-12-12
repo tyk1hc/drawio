@@ -16,6 +16,12 @@
         <mxCell id="hjw0BzsV2dorfpr1pjSg-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Azure Key&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Vaults&lt;/font&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="240" y="130" as="geometry" />
         </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-5" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/general/Storage_Azure_Files.svg;points=[[0.5,0.003,0],[0.5,0.997,0],[0,0.5,0],[1,0.5,0],[0.985,0.01,0],[0.985,0.99,0],[0.015,0.99,0],[0.015,0.01,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="49.23" x="480" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Storage Azure File Shared" vertex="1">
+          <mxGeometry height="40" width="120" x="444.61" y="130" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
