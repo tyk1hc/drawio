@@ -22,6 +22,12 @@
         <mxCell id="hjw0BzsV2dorfpr1pjSg-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Storage Azure File Shared" vertex="1">
           <mxGeometry height="40" width="120" x="444.61" y="130" as="geometry" />
         </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-7" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/containers/Container_Registries.svg;points=[[0.499,0,0],[0.56,1,0],[0,0.481,0],[0.935,0.5,0],[0.687,0.076,0],[1,0.902,0],[0.095,0.699,0],[0.088,0.271,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="50" width="55.74" x="680" y="81" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Azure Container Registry" vertex="1">
+          <mxGeometry height="40" width="120" x="647.87" y="131" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
