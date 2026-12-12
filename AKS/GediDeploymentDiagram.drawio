@@ -509,6 +509,9 @@
             <mxPoint x="530" y="1190" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-160" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 8;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="160" width="320" x="1881.57" y="1038" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
