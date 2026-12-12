@@ -94,6 +94,18 @@
         <mxCell id="hjw0BzsV2dorfpr1pjSg-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Client App&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="107.65" x="848.93" y="439.23" as="geometry" />
         </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-34" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/ai_machine_learning/Azure_OpenAI.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.501,0],[0.957,0.043,0],[0.962,0.952,0],[0.043,0.957,0],[0.05,0.035,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="49.23" width="49.23" x="75.85" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-35" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="" vertex="1">
+          <mxGeometry height="70" width="50.25" x="277.90000000000003" y="529.23" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Azure OpenAI&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="40" y="599.23" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Stardog Database&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="245" y="599.23" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
