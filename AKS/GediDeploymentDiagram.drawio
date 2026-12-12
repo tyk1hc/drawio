@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="ijGRxaIIK--cDY5Yy1lz">
-    <mxGraphModel dx="2260" dy="1255" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1559" dy="866" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -495,7 +495,19 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="hjw0BzsV2dorfpr1pjSg-156" parent="1" style="image;sketch=0;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/mscae/Load_Balancer_feature.svg;points=[[0.5,0,0],[0.499,1,0],[0,0.5,0],[1,0.5,0],[0.77,0.23,0],[0.77,0.77,0],[0.23,0.77,0],[0.23,0.23,0]];labelPerimeter=1;" value="" vertex="1">
-          <mxGeometry height="64.69" width="64.69" x="207.86" y="1255.31" as="geometry" />
+          <mxGeometry height="64.69" width="64.69" x="190" y="1255.31" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-157" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=18;" value="Outbound Load Balancer" vertex="1">
+          <mxGeometry height="40" width="120" x="162.35" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-159" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;dashed=1;strokeWidth=2;" target="hjw0BzsV2dorfpr1pjSg-156" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="222.35" y="1240" />
+            </Array>
+            <mxPoint x="480" y="1240" as="sourcePoint" />
+            <mxPoint x="530" y="1190" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
