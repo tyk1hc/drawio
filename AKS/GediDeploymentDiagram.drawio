@@ -40,6 +40,18 @@
         <mxCell id="hjw0BzsV2dorfpr1pjSg-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Virtual Machine&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="245" y="280" as="geometry" />
         </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-14" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Bastions.svg;points=[[0.916,0.003,0],[0.5,1,0],[0.181,0.5,0],[0.828,0.5,0],[0.991,0.058,0],[0.997,0.67,0],[0.006,0.947,0],[0.009,0.333,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="50" width="42.65" x="475.61" y="231.87" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Bastion&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="103.06" x="445.4" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-16" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Public_IP_Addresses_Classic.svg;points=[[0.499,0.003,0],[0.5,0.997,0],[0,0.5,0],[1,0.5,0],[0.99,0.013,0],[0.99,0.987,0],[0.01,0.987,0],[0.013,0.01,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40.63" width="50" x="680" y="239.37" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Public IP Address&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="120" x="647.87" y="285" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
