@@ -64,6 +64,12 @@
         <mxCell id="hjw0BzsV2dorfpr1pjSg-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Virtual Network Peering&lt;/font&gt;" vertex="1">
           <mxGeometry height="40" width="120" x="840.01" y="278.61" as="geometry" />
         </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-24" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/compute/Kubernetes_Services.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.494,0],[1,0.493,0],[0.822,0.066,0],[0.817,0.929,0],[0.158,0.957,0],[0.163,0.034,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="50" width="56.67" x="72.13" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Private AKS Control Plane&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="120" x="40" y="450" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
