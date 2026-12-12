@@ -74,7 +74,13 @@
           <mxGeometry height="30" width="50.1" x="278.05" y="410" as="geometry" />
         </mxCell>
         <mxCell id="hjw0BzsV2dorfpr1pjSg-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Subnet&lt;/font&gt;" vertex="1">
-          <mxGeometry height="40" width="76.9" x="266.56" y="440" as="geometry" />
+          <mxGeometry height="40" width="76.9" x="266.55" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-28" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/icon-cache1/Inficons-2691/github-676.png;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="49.23" width="49.23" x="480" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="hjw0BzsV2dorfpr1pjSg-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Github&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="76.9" x="466.15999999999997" y="440" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
