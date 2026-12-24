@@ -182,6 +182,15 @@
             <mxPoint x="1440" y="730" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="PZgf6Y0SvCwoyRJioT3l-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&quot;cat&quot; -&amp;gt; [0.2, 0.8, 0.1, ...]" vertex="1">
+          <mxGeometry height="30" width="150" x="365" y="645" as="geometry" />
+        </mxCell>
+        <mxCell id="PZgf6Y0SvCwoyRJioT3l-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&quot;document&quot; -&amp;gt; [0.2, 0.8, 0.1, ...]" vertex="1">
+          <mxGeometry height="30" width="182" x="368" y="887" as="geometry" />
+        </mxCell>
+        <mxCell id="PZgf6Y0SvCwoyRJioT3l-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&quot;what is the...&quot; -&amp;gt; [0.240, 0.885, 0.450, ...]" vertex="1">
+          <mxGeometry height="30" width="225" x="515" y="730" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
